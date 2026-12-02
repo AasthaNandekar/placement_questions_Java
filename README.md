@@ -17,6 +17,7 @@ It covers important Java concepts, frequently asked interview questions, and pra
 - **Collections Framework:** List, Set, Map, ArrayList, LinkedList, HashSet, and HashMap.
 - **Multithreading:** Threads, synchronization, and thread lifecycle.
 - **Java Advanced Concepts:** JVM, JRE, JDK, constructors, interfaces, and packages.
+- **Pattern Programming:** Star patterns, number patterns, pyramids, inverted patterns, hollow patterns, and diamond patterns.
 - **Coding Questions:** Frequently asked Java programming problems for placement preparation.
 
 ## 💡 Repository Objectives
