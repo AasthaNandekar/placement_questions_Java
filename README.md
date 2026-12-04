@@ -1,4 +1,4 @@
-#﻿# ☕ Java Placement Preparation
+﻿# ☕ Java Placement Preparation
 
 A structured collection of **Java programming questions, coding problems, and interview preparation resources** designed to help students strengthen their Java fundamentals and prepare for technical placement interviews.
 
